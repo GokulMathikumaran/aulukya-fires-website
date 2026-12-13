@@ -39,7 +39,7 @@ The website focuses on showcasing fire safety services, establishing business cr
 
 ## Project Preview
 
-![Aulukya Fires Website](./homepage.png)
+![Aulukya Fires Website](./homepage1.png)
 
 ## Live Website
 
